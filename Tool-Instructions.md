@@ -9,6 +9,14 @@ Finnish version: [Työkaluohjeet (suomeksi)](Tyokaluohjeet)
 
 ## Overview
 
+### Permissions
+
+- To open the tool page at all, the user must have the Koha **Plugins → Tool**
+  permission (`plugins: tool`). Superlibrarians have it automatically.
+- The **Record builder** and **Work match candidates** tabs additionally
+  require catalogue editing permission (`editcatalogue` or superlibrarian).
+  Users without it see only the **Search index** tab.
+
 The Bibframe Manager tool has three tabs:
 
 | Tab | Who sees it | Purpose |

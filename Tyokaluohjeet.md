@@ -9,6 +9,14 @@ English version: [Tool instructions (English)](Tool-Instructions)
 
 ## Yleiskuvaus
 
+### Oikeudet
+
+- Työkalusivun avaaminen vaatii Kohan **Liitännäiset → Työkalu** -oikeuden
+  (`plugins: tool`). Superlibrarian-oikeus sisältää sen automaattisesti.
+- **Record builder**- ja **Work match candidates** -välilehdet vaativat
+  lisäksi kuvailuoikeuden (`editcatalogue` tai superlibrarian). Ilman sitä
+  käyttäjä näkee vain **Search index** -välilehden.
+
 Bibframe Manager -työkalussa on kolme välilehteä:
 
 | Välilehti | Kenelle näkyy | Tarkoitus |
