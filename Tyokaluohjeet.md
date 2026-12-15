@@ -1,9 +1,9 @@
-# Bibframe Manager — Käyttöohjeet (suomeksi)
+# Bibframe Manager — Työkaluohjeet
 
 Käyttöohjeet **Bibframe Manager** -liitännäisen työkalusivulle Kohassa
 (Työkalut → Liitännäiset → Bibframe Manager).
 
-English version: [TOOL_INSTRUCTIONS_EN.md](TOOL_INSTRUCTIONS_EN.md)
+English version: [Tool instructions (English)](Tool-Instructions)
 
 ---
 

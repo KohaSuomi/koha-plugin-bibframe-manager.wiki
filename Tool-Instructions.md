@@ -3,7 +3,7 @@
 User instructions for the **Bibframe Manager** plugin tool page in Koha
 (Tools → Plugins → Bibframe Manager).
 
-Finnish version: [TOOL_INSTRUCTIONS_FI.md](TOOL_INSTRUCTIONS_FI.md)
+Finnish version: [Työkaluohjeet (suomeksi)](Tyokaluohjeet)
 
 ---
 
