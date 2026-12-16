@@ -13,7 +13,7 @@ index time and is never persisted.
 ## Documentation
 
 - [Tool instructions (English)](Tool-Instructions)
-- [Työkaluohjeet (suomeksi)](Tyokaluohjeet)
+- [Työkaluohjeet (suomeksi)](Työkaluohjeet)
 
 ## More information
 
