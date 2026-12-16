@@ -49,17 +49,34 @@ Elasticsearch-indeksistä.
 - **Toiminnot** tuloksittain:
   - *Edit in builder* (vaatii kuvailuoikeuden) lataa tietueen Record
     builder -välilehdelle.
-  - *View linked data* avaa tietuemodaalin: tallennettu yhteenveto (teos,
-    alkuperäinen nimeke, kieli, teostyyppi, aiheet, tekijät, instanssit,
-    tunnisteet), osateokset ja kaikki linkitetyt tripletit.
+  - *View details* avaa erillisen Record detail -sivun: tallennettu
+    yhteenveto (teos, alkuperäinen nimeke, kieli, teostyyppi, aiheet,
+    tekijät, instanssit, tunnisteet), osateokset ja kaikki linkitetyt
+    tripletit. Sivulla on myös LoC/WEMI-muodon valitsin ja *Edit in
+    builder* -painike (kuvailuoikeuden vaatien).
 - **Näppäimet**: <kbd>↑</kbd> / <kbd>↓</kbd> liikkuvat tuloksissa,
-  <kbd>Enter</kbd> avaa valitun tietueen Kohassa.
+  <kbd>Enter</kbd> avaa valitun tietueen Record detail -sivun.
 - **Sivutus**: vierittäminen lähelle loppua lataa lisää tuloksia
   automaattisesti; myös *Load more* -painike on käytettävissä.
 - **Hakuhistoria**: viimeisimmät haut tallennetaan selaimen paikalliseen
   muistiin (enintään 20) ja ehdotetaan kirjoitettaessa. <kbd>↑</kbd> /
   <kbd>↓</kbd> valitsee ehdotuksen, <kbd>Enter</kbd> suorittaa haun ja
   <kbd>Esc</kbd> sulkee listan.
+
+## Record detail (Tietueen tiedot)
+
+Erillinen, vain luku -muotoinen näkymä tallennetusta BIBFRAME-tietueesta.
+Saatavilla hakutuloksista (*View details*) tai `?detail=N`-URL-parametrilla
+(käytetään myös Kohan hakusillan kautta). Käytettävissä kaikille
+`plugins: tool` -oikeuden omaaville.
+
+- **Sisältö**: teos (nimeke, alkuperäinen nimeke, kieli, teostyyppi,
+  aiheet, URI), tekijät, instanssit (julkaisija, paikka, päivämäärä,
+  laajuus, tunnisteet), osateokset ja kaikki linkitetyt tripletit.
+- **Muotovalitsin**: vaihda tripletit WEMI (4-tasoinen) ja LoC BIBFRAME
+  (3-tasoinen) -muotojen välillä; oletus on asetuksissa valittu standardi.
+- **Toiminnot**: *Edit in builder* (vaatii kuvailuoikeuden) lataa
+  tietueen Record builder -välilehdelle; *Back* palaa hakemistoon.
 
 ## Record builder (Tietueen rakentaja)
 
