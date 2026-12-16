@@ -78,7 +78,7 @@ ja vie se Turtle-, JSON-LD-, N-Triples- tai RDF/XML-muodossa.
   - **Output Format**: Turtle (`.ttl`), JSON-LD (`.jsonld`), N-Triples
     (`.nt`) tai RDF/XML (`.rdf`).
 - **Tietueen rakentaminen**:
-  - Lisää juurentiteetti klikkaamalla **Work**.
+  - Lisää juurientiteetti klikkaamalla **Work**.
   - Lisää seuraava taso isäntäkortin *Add Expression* / *Add Instance*- tai
     *Add Manifestation* -painikkeesta. Niteet hallitaan Kohan `items`-taulussa,
     eikä niitä muokata tässä.
