@@ -50,16 +50,33 @@ Searches the Elasticsearch index built from the semantic store
 - **Actions** per result:
   - *Edit in builder* (requires catalogue edit permission) loads the record
     into the Record builder tab.
-  - *View linked data* opens a detail modal with the stored summary (Work,
-    original title, language, work type, subjects, agents, instances,
-    identifiers), component parts, and all linked triples.
+  - *View details* opens a standalone Record detail page with the stored
+    summary (Work, original title, language, work type, subjects, agents,
+    instances, identifiers), component parts, and all linked triples. The
+    page also offers a LoC/WEMI format toggle for the triples view and an
+    *Edit in builder* button (for users with catalogue edit permission).
 - **Keyboard**: <kbd>↑</kbd> / <kbd>↓</kbd> move between results,
-  <kbd>Enter</kbd> opens the selected record in the Koha catalogue.
+  <kbd>Enter</kbd> opens the selected record's Record detail page.
 - **Paging**: scrolling near the bottom loads more results automatically;
   a *Load more* button is also available.
 - **Search history**: recent queries are stored locally in the browser
   (up to 20) and suggested while typing. <kbd>↑</kbd> / <kbd>↓</kbd> select
   a suggestion, <kbd>Enter</kbd> runs it, <kbd>Esc</kbd> closes the list.
+
+## Record detail
+
+A standalone, read-only view of a stored BIBFRAME record, reachable from
+the search results (*View details*) or via a `?detail=N` URL parameter
+(also used by the Koha search bridge). Available to all users with the
+`plugins: tool` permission.
+
+- **Content**: Work (title, original title, language, work type, subjects,
+  URI), agents, instances (publisher, place, date, extent, identifiers),
+  component parts, and all linked triples.
+- **Format toggle**: switch the triples view between WEMI (4-level) and
+  LoC BIBFRAME (3-level); defaults to the configured standard.
+- **Actions**: *Edit in builder* (requires catalogue edit permission) loads
+  the record into the Record builder; *Back* returns to the search tab.
 
 ## Record builder
 
